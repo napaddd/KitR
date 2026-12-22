@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:potion_contents": {
+      "potion": "minecraft:strong_strength",
+      "custom_effects": []
+    },
+    "!minecraft:custom_data": {}
+  }
+}

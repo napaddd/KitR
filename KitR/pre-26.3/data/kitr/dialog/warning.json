@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "",
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:barrier"
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "WARNING",
+        "color": "dark_red",
+        "bold": true
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Doing this will RESET EVERYTHING in the config to the way it is in vanilla, including things like the Mace craft counter.",
+        "color": "red"
+      }
+    }
+  ],
+  "inputs": [],
+  "can_close_with_escape": false,
+  "pause": true,
+  "exit_action": {
+    "label": {
+      "text": "Reset Config",
+      "color": "dark_red",
+      "bold": true
+    },
+    "width": 185,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "function kitr:system/reset_config"
+    }
+  },
+  "columns": 1,
+  "actions": [
+    {
+      "label": "Nevermind",
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "kitr:config"
+      }
+    }
+  ]
+}

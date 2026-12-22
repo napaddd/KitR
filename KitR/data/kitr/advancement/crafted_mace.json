@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "crafted_mace": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "minecraft:mace"
+      }
+    }
+  },
+  "rewards": {
+    "function": "kitr:system/mace/crafted"
+  }
+}

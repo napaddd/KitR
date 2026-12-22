@@ -1,0 +1,2 @@
+advancement revoke @s only kitr:placed_tnt
+execute unless score #tnt_auto_ignite kit_settings matches 0 run fill ~6 ~6 ~6 ~-6 ~-6 ~-6 command_block{auto:1b,Command:"function kitr:system/explosives/ignite_tnt with storage kitr:settings"} replace tnt

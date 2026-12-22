@@ -1,0 +1,19 @@
+{
+  "function": "minecraft:set_components",
+  "components": {
+    "minecraft:potion_contents": {
+      "custom_color": 7891290,
+      "custom_name": "weaving",
+      "custom_effects": [
+        {
+          "id": "minecraft:weaving",
+          "amplifier": 0,
+          "duration": 9600
+        }
+      ]
+    },
+    "minecraft:custom_data": {
+      "longer_weaving": true
+    }
+  }
+}

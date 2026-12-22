@@ -1,1 +1,0 @@
-dialog show @s kit:config

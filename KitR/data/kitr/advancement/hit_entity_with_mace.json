@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "mace": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:mace_smash",
+                "expected": false
+              }
+            ],
+            "direct_entity": {
+              "minecraft:equipment": {
+                "mainhand": {
+                  "items": "minecraft:mace"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "kitr:system/mace/hit_entity_with_mace"
+  }
+}

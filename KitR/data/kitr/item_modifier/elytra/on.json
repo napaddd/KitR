@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:glider": {},
+    "!minecraft:custom_data": {}
+  }
+}
