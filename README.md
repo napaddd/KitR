@@ -24,7 +24,7 @@ Has sliders to set the max level of these enchantments: Sharpness, Protection, F
 ### ![SMP Features Icon](https://cdn.modrinth.com/data/cached_images/82b63acccfece809780f0c393a6ce1568e91f259.png) Custom SMP Features
 Currently only has **Bliss Dragon Egg** which puts the Dragon Egg holder at 20 hearts
 ### ![Misc Icon](https://cdn.modrinth.com/data/cached_images/61edf342c79bcc1998d7de5770b775e99865877d.png) Miscellaneous
-Exclude Creative players from most KitR rules, give an excluded netherite set, and reset the config
+Exclude Creative players from most KitR rules, give an excluded netherite set, export/import the config and reset the config
 ### ![Presets Icon](https://cdn.modrinth.com/data/cached_images/0e617a8065bc59f17a7bb2c5e8fcabeb381bcde0.png) Presets
 **Vanilla**, **Diamond SMP**, **Lifesteal SMP** _(Season 8)_ and **Strength SMP** _(Season 4)_
 
