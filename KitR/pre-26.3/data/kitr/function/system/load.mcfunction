@@ -111,12 +111,12 @@ execute unless score #max_knockback_lvl kit_settings = #max_knockback_lvl kit_se
 execute unless score #max_power_lvl kit_settings = #max_power_lvl kit_settings run scoreboard players set #max_power_lvl kit_settings 5
 execute unless score #max_punch_lvl kit_settings = #max_punch_lvl kit_settings run scoreboard players set #max_punch_lvl kit_settings 2
 
-execute unless score #longer_strength_2 kit_settings = #longer_strength_2 kit_settings run scoreboard players set #longer_strength_2 kit_settings 0
-execute unless score #longer_speed_2 kit_settings = #longer_speed_2 kit_settings run scoreboard players set #longer_speed_2 kit_settings 0
-execute unless score #longer_weaving kit_settings = #longer_weaving kit_settings run scoreboard players set #longer_weaving kit_settings 0
+scoreboard players add #longer_strength_2 kit_settings 0
+scoreboard players add #longer_speed_2 kit_settings 0
+scoreboard players add #longer_weaving kit_settings 0
 
-execute unless score #exclude_creative kit_settings = #exclude_creative kit_settings run scoreboard players set #exclude_creative kit_settings 0
+scoreboard players add #exclude_creative kit_settings 0
 
-execute unless score #bliss_dragon_egg kit_settings = #bliss_dragon_egg kit_settings run scoreboard players set #bliss_dragon_egg kit_settings 0
+scoreboard players add #bliss_dragon_egg kit_settings 0
 
 function kitr:system/update_data_storage

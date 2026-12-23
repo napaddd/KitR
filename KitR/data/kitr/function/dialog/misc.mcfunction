@@ -77,6 +77,22 @@ $dialog show @s \
             }\
         },\
         {\
+            label: " Export Config",\
+            width:185,\
+            action: {\
+            type: "minecraft:run_command",\
+            command: "function kitr:system/export"\
+            }\
+        },\
+        {\
+            label: " Import Config",\
+            width:185,\
+            action: {\
+            type: "minecraft:run_command",\
+            command: "function kitr:dialog/import"\
+            }\
+        },\
+        {\
             label: {\
                 atlas:"minecraft:items",\
                 sprite:"minecraft:item/barrier",\

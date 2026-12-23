@@ -18,6 +18,16 @@ schedule clear kitr:system/loop/longer_strength_2
     
 function kitr:system/loop/normal_speed_2            
 schedule clear kitr:system/loop/longer_speed_2  
-    
+
 function kitr:system/loop/normal_weaving            
-schedule clear kitr:system/loop/longer_weaving      
+schedule clear kitr:system/loop/longer_weaving
+
+schedule clear kitr:system/loop/enchant_cap/breach
+schedule clear kitr:system/loop/enchant_cap/density
+schedule clear kitr:system/loop/enchant_cap/fire_aspect
+schedule clear kitr:system/loop/enchant_cap/knockback
+schedule clear kitr:system/loop/enchant_cap/lunge
+schedule clear kitr:system/loop/enchant_cap/power
+schedule clear kitr:system/loop/enchant_cap/protection
+schedule clear kitr:system/loop/enchant_cap/punch
+schedule clear kitr:system/loop/enchant_cap/sharpness
