@@ -7,26 +7,26 @@ You can **suggest new features** or **report bugs** in my discord server : https
 Downloading the project for version before **1.21.11** will give you the V1 of the project, which is "_Equipment Manager_" and has a lot less features.
 
 ## ❔ How to use
-To open the config screen, open the Pause Menu by pressing **ESC** and click on **Kit Config**. 
-
-Running **/function kit:config** in the chat is also an option. 
-
-These two ways can only be accessed if you have OP permissions.
+To open the config screen, run **/function kit:config** in the chat with operator permissions. 
 
 ## ⚙️ Features
 In the Kit Config, there are 5 categories : 
 
-_(See **Gallery** in the Modrinth page for more details)_
+_(See **Gallery** for more details)_
 ### ![Weapons Icon](https://cdn.modrinth.com/data/cached_images/69b0fbb2b92ffdde72823bd0ea561582e9323888.png) Weapons, tools and armor
 Toggle every single Netherite piece, the netherite upgrade and has 2 sub-categories : Mace Options and Explosives Options
 ### ![Utilites Icon](https://cdn.modrinth.com/data/cached_images/28c6b3288d065f0ea1fbb696d647342dd0517ae2.gif) Utilities
 Toggle certain PVP utilities like Totems, Elytra, Cobwebs and others and put a cap on how many of a certain item can be held in the inventory (item caps might work in an annoying way). This category also has a sub-category : Ender Pearl Options
 ### ![Potions Icon](https://cdn.modrinth.com/data/cached_images/640a5be5c62b300b1c84e558aaa3124aa409a907.png) Potions
-Currently only has **Longer Strength II** and **Longer Speed II**
+**Longer Strength II**, **Longer Speed II** and **Longer Weaving**
+### ![Enchantments Icon](https://cdn.modrinth.com/data/cached_images/88e82d4ead8b30b0197f96eac1229c307afa5d03.gif) Enchantments
+Has sliders to set the max level of these enchantments: Sharpness, Protection, Fire Aspect, Density, Breach, Lunge, Knockback, Power and Punch
 ### ![SMP Features Icon](https://cdn.modrinth.com/data/cached_images/82b63acccfece809780f0c393a6ce1568e91f259.png) Custom SMP Features
 Currently only has **Bliss Dragon Egg** which puts the Dragon Egg holder at 20 hearts
 ### ![Misc Icon](https://cdn.modrinth.com/data/cached_images/61edf342c79bcc1998d7de5770b775e99865877d.png) Miscellaneous
-Options for the config itself
+Exclude Creative players from most KitR rules, give an excluded netherite set, and reset the config
+### ![Presets Icon](https://cdn.modrinth.com/data/cached_images/0e617a8065bc59f17a7bb2c5e8fcabeb381bcde0.png) Presets
+**Vanilla**, **Diamond SMP**, **Lifesteal SMP** _(Season 8)_ and **Strength SMP** _(Season 4)_
 
 
 <details>
