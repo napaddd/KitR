@@ -57,7 +57,7 @@ scoreboard players set #max_protection_lvl kit_settings 4
 scoreboard players set #max_fire_aspect_lvl kit_settings 2
 scoreboard players set #max_density_lvl kit_settings 5
 scoreboard players set #max_breach_lvl kit_settings 4
-scoreboard players set #max_lunge_lvl kit_settings 3
+scoreboard players set #max_lunge_lvl kit_settings 0
 scoreboard players set #max_knockback_lvl kit_settings 2
 scoreboard players set #max_power_lvl kit_settings 5
 scoreboard players set #max_punch_lvl kit_settings 2

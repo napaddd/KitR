@@ -1,2 +1,0 @@
-# warn-off target-selector-no-dimension
-$execute as @e[nbt={Item:{id:"minecraft:ender_pearl"}},type=minecraft:item] run data modify entity @s Item merge value {components:{"minecraft:use_cooldown": {seconds: $(pearl_cooldown).0f}}}

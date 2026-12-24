@@ -1,3 +1,4 @@
+$scoreboard players set #shield kit_settings $(shield)
 $scoreboard players set #totem kit_settings $(totem)
 $scoreboard players set #totem_cap kit_settings $(totem_cap)
 $scoreboard players set #cobweb kit_settings $(cobweb)
@@ -12,6 +13,7 @@ $scoreboard players set #xp_cap kit_settings $(xp_cap)
 $scoreboard players set #elytra kit_settings $(elytra)
 $scoreboard players set #rocket kit_settings $(rocket)
 
+$data modify storage kitr:settings shield set value $(shield)
 $data modify storage kitr:settings totem set value $(totem)
 $data modify storage kitr:settings totem_cap set value $(totem_cap)
 $data modify storage kitr:settings cobweb set value $(cobweb)

@@ -1,4 +1,4 @@
-execute as @a[tag=!creative] unless score @s is_op matches 1 run function kitr:system/check_for_items
+execute as @a[tag=!creative] run function kitr:system/check_for_items
 
 # Lifesteal
 #execute as @a unless score @s hearts = @s hearts run scoreboard players set @s hearts 10
